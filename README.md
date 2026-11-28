@@ -1,10 +1,10 @@
-Fridge Hero
+# Fridge Hero
 
 A small browser app that turns three ingredients into a three-step recipe with Google Gemini.
 
 ## Preview
 
-![Fridge Hero app screenshot](assets/fridge-hero-preview.png)
+![Fridge Hero app screenshot](fridge-hero-preview.png)
 
 ## Run it
 
@@ -14,4 +14,4 @@ The app sends recipe prompts and your API key directly from your browser to Goog
 
 ## Publish with GitHub Pages
 
-Upload all files in this folder, including the `assets` folder, to the root of a GitHub repository. In the repository's Pages settings, choose the `main` branch and `/ (root)` as the publishing source. The site entry point is `index.html`.
+Upload all four files in this folder to the root of a GitHub repository. In the repository's Pages settings, choose the `main` branch and `/ (root)` as the publishing source. The site entry point is `index.html`.
